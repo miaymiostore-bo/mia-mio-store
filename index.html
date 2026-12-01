@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Catálogo de Mía &amp; Mío Store, tienda de ropa para hombre y mujer.">
+<meta name="theme-color" content="#102820">
+<title>Catálogo | Mía &amp; Mío Store</title>
+<style>
+:root{color-scheme:light;--paper:#f8f4e9;--green:#102820;--gold:#e4c585;--ink:#242a24;--line:#d9d0bc;--wine:#681e32}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}h1,h2,h3,p{margin:0}a{color:inherit}button,select,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #956826;outline-offset:3px}[hidden]{display:none!important}
+header{background:#0b1d17;color:var(--gold);border-bottom:1px solid #aa8a4b66}.nav{width:min(1120px,calc(100% - 40px));height:74px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.nav img{width:136px;display:block}.nav a:last-child{font-size:.88rem;text-decoration:none}.nav a:last-child:hover{text-decoration:underline}
+.hero{position:relative;overflow:hidden;border-bottom:4px solid #a58348;background:radial-gradient(ellipse at 38% 5%,#204837,#102820 63%,#0b1c17);color:#fff7e4;padding:68px 22px 74px;text-align:center}.hero-content{position:relative;z-index:1}.hero:before,.hero:after{content:"";position:absolute;top:-120px;width:420px;height:660px;border:1px solid #e4c58538;border-radius:50%;transform:rotate(31deg);box-shadow:0 0 0 28px #e4c5850c,0 0 0 55px #e4c5850c}.hero:before{left:-310px}.hero:after{right:-310px;transform:rotate(-31deg)}.hero-logo{display:block;width:min(460px,92%);margin:0 auto 24px}.hero h1{font:400 clamp(2.2rem,5.5vw,4.5rem)/1.03 Georgia,serif;letter-spacing:-.045em}.hero p{margin-top:14px;color:#e9d7ad}.hero a{display:inline-block;margin-top:28px;padding:12px 23px;background:var(--gold);color:#15281d;text-decoration:none;font-weight:650}
+main{width:min(1120px,calc(100% - 40px));margin:0 auto;padding:58px 0 72px}.collection-head{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:24px;gap:24px}.collection-head h2{font:400 clamp(2.2rem,6vw,4rem)/1.02 Georgia,serif;letter-spacing:-.045em}.collection-head p{color:var(--wine);margin-bottom:9px;font-size:.88rem;font-weight:700;letter-spacing:.045em}.notice{margin-top:26px;padding:25px 27px;background:#f1eadb;border-left:3px solid #a58548}.notice h3{font:400 1.55rem Georgia,serif}.notice p{margin-top:8px;line-height:1.55}.filters{display:flex;flex-wrap:wrap;gap:16px;margin:24px 0}.filters label{display:grid;gap:5px;font-size:.88rem}.filters input,.filters select{border:1px solid var(--line);padding:10px;background:#fffdf8;color:var(--ink);max-width:100%;min-width:120px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,228px),1fr));gap:20px}.product{background:#fffdf8;border:1px solid var(--line);min-width:0}.product img,.image-fallback{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#eee8da}.image-fallback{display:grid;place-items:center;color:#534d41;padding:14px;text-align:center}.details{padding:16px}.details h3{font-size:1.05rem;margin-bottom:8px}.details p{font-size:.91rem;margin-bottom:6px}.details button{width:100%;border:1px solid var(--green);background:var(--green);color:#fff;padding:9px;margin-top:12px}.details button:disabled{border-color:#d9d0bc;background:#eee8da;color:#534d41}.selection{margin:0 0 22px;padding:16px;background:#eae2ce;border-left:3px solid #a58548}.selection button{background:none;border:1px solid #82683a;color:var(--ink);padding:5px 9px;margin-top:8px}.selection input{width:100%;padding:8px;margin-top:8px}.result-count{margin-bottom:14px}footer{background:var(--green);color:#f7edd4;padding:27px 20px;text-align:center;font-size:.9rem}
+@media(max-width:520px){.hero{padding:52px 20px 59px}.nav{height:64px}main{padding:41px 0 54px}.collection-head{align-items:start;flex-direction:column;gap:0}.filters label{width:100%}}
+.cart{margin-top:36px;padding:24px;background:#f1eadb;border:1px solid var(--line)}.cart h2{font:1.8rem Georgia,serif;margin-bottom:12px}.cart ul{padding:0;list-style:none}.cart li{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}.cart li span{flex:1 1 220px}.cart button{background:#fffdf8;color:var(--green);border:1px solid #82683a;padding:6px 10px}.contacts{display:grid;gap:14px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}.contacts div{display:grid;gap:7px}.contacts a{width:fit-content}.contacts .whatsapp{padding:8px 11px;background:var(--green);color:white;text-decoration:none}.nav button,.nav .cart-link{color:inherit;background:none;border:1px solid #aa8a4b66;padding:7px 10px;text-decoration:none;white-space:nowrap}
+.photo-button{display:block;width:100%;border:0;padding:0;background:#eee8da;cursor:zoom-in}.details .direct{background:transparent;color:var(--green);margin-top:8px}.product-dialog{width:min(690px,calc(100% - 28px));max-height:calc(100% - 28px);padding:18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);overflow:auto}.product-dialog::backdrop{background:#06130ed9}.dialog-top{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:10px}.dialog-top h2{font:1.5rem Georgia,serif}.dialog-top button{border:1px solid var(--line);padding:6px 10px;background:white;color:var(--ink)}.product-dialog img{display:block;width:100%;max-height:67vh;object-fit:contain;background:#eee8da;margin-top:12px}</style>
+<script src="./inventario.js" defer></script>
+</head>
+<body>
+<header><nav class="nav" aria-label="Navegación principal">
+<a href="#inicio" aria-label="Mía y Mío Store, inicio"><img src="./img/logo-dorado.svg" alt="" width="136" height="54"></a>
+<a class="cart-link" href="#carrito">Carrito (<span id="cart-count">0</span>)</a>
+</nav></header>
+<div class="hero" id="inicio"><div class="hero-content">
+<img class="hero-logo" src="./img/logo-dorado.svg" alt="Mía &amp; Mío Store" width="460" height="184" style="height:auto">
+<h1>Catálogo de Navidad</h1>
+<p>Ropa para hombre y mujer</p>
+<a href="#coleccion">Explorar colección</a>
+</div></div>
+<main id="coleccion">
+<div class="collection-head"><div><p>Ropa interior masculina</p><h2>Calvin Klein</h2></div></div>
+<section id="pending" class="notice"><h3>Colección en preparación</h3><p>Pronto podrás consultar los modelos, sus tallas y códigos.</p></section>
+<div id="inventory" hidden>
+<div class="filters">
+<label>Buscar por código<input type="search" id="search" placeholder="Escribe el código"></label>
+<label>Talla<select id="size"><option value="">Todas las tallas</option></select></label>
+<label>Disponibilidad<select id="available"><option value="">Todos los productos</option><option value="yes">Disponibles</option></select></label>
+</div>
+<p class="result-count" id="count" role="status"></p>
+<div class="grid" id="grid"></div>
+</div>
+<section id="carrito" class="cart" aria-labelledby="cart-title">
+<h2 id="cart-title">Carrito y contacto</h2>
+<p id="cart-status" role="status">Tu carrito está vacío.</p>
+<ul id="cart-items" aria-label="Productos en el carrito"></ul>
+<p id="cart-help" hidden>Elige un vendedor para compartir tu pedido por WhatsApp.</p>
+<div class="contacts">
+<div><strong>Vendedor 1</strong><a href="tel:+59157800599">+591 57800599</a><a class="whatsapp" id="wa-1" href="https://wa.me/59157800599" target="_blank" rel="noopener noreferrer">WhatsApp · Vendedor 1</a></div>
+<div><strong>Vendedor 2</strong><a href="tel:+59157800361">+591 57800361</a><a class="whatsapp" id="wa-2" href="https://wa.me/59157800361" target="_blank" rel="noopener noreferrer">WhatsApp · Vendedor 2</a></div>
+</div>
+</section>
+</main>
+<dialog id="product-dialog" class="product-dialog" aria-labelledby="product-dialog-title">
+<div class="dialog-top"><h2 id="product-dialog-title"></h2><form method="dialog"><button autofocus>Cerrar</button></form></div>
+<p id="product-dialog-details"></p>
+<img id="product-dialog-image" alt="" hidden>
+<div id="product-dialog-contacts" class="contacts" hidden>
+<a class="whatsapp" id="product-wa-1" target="_blank" rel="noopener noreferrer">WhatsApp · Vendedor 1</a>
+<a class="whatsapp" id="product-wa-2" target="_blank" rel="noopener noreferrer">WhatsApp · Vendedor 2</a>
+</div>
+</dialog><footer>Mía &amp; Mío Store</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const byId = id => document.getElementById(id);
+  const products = (Array.isArray(window.productos) ? window.productos : []).flatMap(record => {
+    if (!record || typeof record.foto !== 'string' || !record.foto.trim() || /[/\\]/.test(record.foto)) return [];
+    const filename = record.foto.trim().normalize('NFC');
+    const [, derivedSize, derivedCode] =
+      filename.match(/^talla\s+(\S+)(?:\s+trunk)?\s+c[oó]digo\s+([^\s.]+)\.[^.]+$/i) ||
+      filename.match(/^([^_]+)_([^_].*)\.[^.]+$/) || [];
+    const size = String(record.talla ?? derivedSize ?? '').trim().toUpperCase();
+    const code = String(record.codigo ?? derivedCode ?? '').trim();
+    if (!size || !code) return [];
+    const isTrunk = /(?:^|[^a-z0-9])trunk(?:$|[^a-z0-9])/i.test(record.foto);
+    const cut = isTrunk ? 'Bóxer corto (Trunk)' : 'Bóxer clásico';
+    return [{ size, code, id: String(record.id ?? code), cut, photo: record.foto, available: record.disponible === true }];
+  });
+  const cartKey = 'mia-y-mio-carrito';
+  const cart = new Map();
+  try {
+    const saved = JSON.parse(localStorage.getItem(cartKey) || '{}');
+    products.filter(product => product.available).forEach(product => {
+      const qty = saved?.[product.id];
+      if (Number.isSafeInteger(qty) && qty > 0 && qty <= 99) cart.set(product.id, qty);
+    });
+  } catch {}
+
+  function changeQuantity(product, delta) {
+    const quantity = (cart.get(product.id) || 0) + delta;
+    if (quantity > 99) return;
+    if (quantity > 0) cart.set(product.id, quantity);
+    else cart.delete(product.id);
+    try { localStorage.setItem(cartKey, JSON.stringify(Object.fromEntries(cart))); } catch {}
+    renderCart();
+  }
+
+  function renderCart() {
+    const rows = products.filter(product => cart.has(product.id));
+    const total = [...cart.values()].reduce((sum, qty) => sum + qty, 0);
+    const active = document.activeElement;
+    const control = active?.dataset.cartControl;
+    const retainedFocus = active?.dataset.cartCode;
+    let replacement;
+    byId('cart-count').textContent = total;
+    byId('cart-status').textContent = total ? total + (total === 1 ? ' unidad en el carrito.' : ' unidades en el carrito.') : 'Tu carrito está vacío.';
+    byId('cart-help').hidden = !total;
+    byId('cart-items').replaceChildren(...rows.map(product => {
+      const qty = cart.get(product.id);
+      const row = document.createElement('li');
+      const label = document.createElement('span');
+      label.textContent = product.cut + ' · Talla ' + product.size + ' · Código ' + product.code + ' × ' + qty;
+      row.append(label);
+      for (const [text, delta, action] of [['−', -1, 'Quitar una unidad'], ['+', 1, 'Añadir una unidad']]) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = text;
+        button.dataset.cartCode = product.id;
+        button.dataset.cartControl = text;
+        button.setAttribute('aria-label', action + ', código ' + product.code);
+        button.addEventListener('click', () => changeQuantity(product, delta));
+        if (product.id === retainedFocus && text === control) replacement = button;
+        row.append(button);
+      }
+      return row;
+    }));
+    if (control) (replacement || byId('wa-1')).focus();
+    const lines = rows.map(product => '- Código ' + product.code + ' | Talla ' + product.size + ' | ' + product.cut + ' | Cantidad ' + cart.get(product.id));
+    const message = lines.length
+      ? ['Hola, Mía & Mío Store. Quisiera consultar este pedido Calvin Klein:', ...lines, '¿Me confirman disponibilidad y precio?'].join('\n')
+      : 'Hola, Mía & Mío Store. Quisiera consultar por el catálogo.';
+    ['59157800599', '59157800361'].forEach((number, index) => {
+      byId('wa-' + (index + 1)).href = 'https://wa.me/' + number + '?text=' + encodeURIComponent(message);
+    });
+  }
+
+  renderCart();
+  if (!products.length) return;
+
+  const sizeFilter = byId('size');
+  const search = byId('search');
+  const availability = byId('available');
+  const grid = byId('grid');
+
+  byId('pending').hidden = true;
+  byId('inventory').hidden = false;
+  const sizes = [...new Set(products.map(product => product.size))];
+  sizes.sort((a, b) => a.localeCompare(b, 'es', { numeric: true }));
+  sizes.forEach(size => sizeFilter.add(new Option(size, size)));
+
+  const paragraph = (label, value) => {
+    const element = document.createElement('p');
+    element.textContent = label + ' · ' + value;
+    return element;
+  };
+
+  const productDialog = byId('product-dialog');
+  function showProduct(product, photoUrl) {
+    const photo = byId('product-dialog-image');
+    photo.hidden = !photoUrl;
+    if (photoUrl) {
+      photo.src = photoUrl;
+      photo.alt = product.cut + ' Calvin Klein, código ' + product.code;
+    }
+    byId('product-dialog-title').textContent = product.cut;
+    byId('product-dialog-details').textContent = 'Talla ' + product.size + ' · Código ' + product.code;
+    byId('product-dialog-contacts').hidden = !product.available;
+    const message = 'Hola, Mía & Mío Store. Me interesa el modelo Calvin Klein ' + product.cut
+      + ', código ' + product.code + ', talla ' + product.size + '. ¿Me confirman precio y disponibilidad?';
+    for (const index of [1, 2]) {
+      const link = new URL(byId('wa-' + index).href);
+      link.searchParams.set('text', message);
+      byId('product-wa-' + index).href = link.href;
+    }
+    productDialog.showModal();
+  }
+  function card(product) {
+    const article = document.createElement('article');
+    article.className = 'product';
+    const image = document.createElement('img');
+    image.alt = product.cut + ' Calvin Klein, código ' + product.code;
+    image.loading = 'lazy';
+    image.addEventListener('error', () => {
+      const fallback = document.createElement('div');
+      fallback.className = 'image-fallback';
+      fallback.textContent = 'Foto pendiente';
+      image.replaceWith(fallback);
+    }, { once: true });
+    image.src = './img/' + encodeURIComponent(product.photo);
+
+    const details = document.createElement('div');
+    details.className = 'details';
+    const title = document.createElement('h3');
+    title.textContent = product.cut;
+    const select = document.createElement('button');
+    select.type = 'button';
+    select.textContent = product.available ? 'Añadir al carrito' : 'Agotado';
+    select.disabled = !product.available;
+    select.setAttribute('aria-label', select.textContent + ', código ' + product.code);
+    select.addEventListener('click', () => changeQuantity(product, 1));
+    details.append(title, paragraph('Talla', product.size), paragraph('Código', product.code), select);
+    const photoButton = document.createElement('button');
+    photoButton.type = 'button';
+    photoButton.className = 'photo-button';
+    photoButton.setAttribute('aria-label', 'Ampliar foto del código ' + product.code);
+    photoButton.append(image);
+    photoButton.addEventListener('click', () => showProduct(product, image.src));
+    image.addEventListener('error', () => { photoButton.disabled = true; }, { once: true });
+    if (product.available) {
+      const direct = document.createElement('button');
+      direct.type = 'button';
+      direct.className = 'direct';
+      direct.textContent = 'Pedir por WhatsApp';
+      direct.setAttribute('aria-label', direct.textContent + ', código ' + product.code);
+      direct.addEventListener('click', () => showProduct(product, ''));
+      details.append(direct);
+    }
+    article.append(photoButton, details);
+    return article;
+  }
+
+  function render() {
+    const query = search.value.trim().toLocaleLowerCase('es');
+    const matched = products.filter(product =>
+      product.code.toLocaleLowerCase('es').includes(query) &&
+      (!sizeFilter.value || product.size === sizeFilter.value) &&
+      (!availability.value || product.available)
+    );
+    byId('count').textContent = matched.length === 0
+      ? 'No hay productos que coincidan con la búsqueda.'
+      : matched.length === 1 ? '1 producto' : matched.length + ' productos';
+    grid.replaceChildren(...matched.map(card));
+  }
+
+  search.addEventListener('input', render);
+  sizeFilter.addEventListener('change', render);
+  availability.addEventListener('change', render);
+  render();
+});
+</script>
+</body>
+</html>
+
+
+
+
+
