@@ -21,6 +21,8 @@ main{width:min(1120px,calc(100% - 40px));margin:0 auto;padding:58px 0 72px}.coll
 .size-guide table{width:100%;max-width:520px;margin-top:12px;border-collapse:collapse;font-size:.88rem;text-align:left}
 .size-guide th,.size-guide td{padding:7px 6px;border-bottom:1px solid var(--line)}
 .size-guide thead{background:#f1eadb}
+.product{position:relative}
+.sold-out-label{position:absolute;top:12px;right:12px;pointer-events:none;padding:6px 12px;border:1px solid #d5b676;background:var(--wine);color:#fff5df;font-size:.84rem;font-weight:700;border-radius:3px}
 </style>
 <script src="./inventario.js" defer></script>
 </head>
@@ -246,6 +248,12 @@ document.addEventListener('DOMContentLoaded', () => {
       details.append(direct);
     }
     article.append(photoButton, details);
+    if (!product.available) {
+      const soldOutLabel = document.createElement('span');
+      soldOutLabel.className = 'sold-out-label';
+      soldOutLabel.textContent = 'Agotado';
+      article.append(soldOutLabel);
+    }
     return article;
   }
 
@@ -277,7 +285,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 </body>
 </html>
-
 
 
 
