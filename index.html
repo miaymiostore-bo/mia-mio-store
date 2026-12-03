@@ -96,8 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
       [];
     const legacy = named.length ? [] : filename.match(/^([^_]+)_([^_].*)\.[^.]+$/) || [];
     const [, derivedSize = legacy[1], style, derivedCode = legacy[2]] = named;
-    const size = String(record.talla ?? derivedSize ?? '').trim().toUpperCase();
-    const code = String(record.codigo ?? derivedCode ?? '').trim();
+    const size = String((named.length ? derivedSize : record.talla ?? derivedSize) ?? '').trim().toUpperCase();
+    const code = String((named.length ? derivedCode : record.codigo ?? derivedCode) ?? '').trim();
     if (!size || !code) return [];
     const women = style?.toLowerCase() === 'mujer';
     const isTrunk = /(?:^|[^a-z0-9])trunk(?:$|[^a-z0-9])/i.test(record.foto);

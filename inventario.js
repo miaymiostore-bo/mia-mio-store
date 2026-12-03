@@ -546,5 +546,33 @@ window.productos = [
   {
     "foto": "Talla XS Mujer Código 88.jpg",
     "disponible": true
+  },
+  {
+    "foto": "Talla L Código 1.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Código 9.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Código 10.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Código 13.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Código 15.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla M Código 28.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Código 85.jpg",
+    "disponible": true
   }
 ];
