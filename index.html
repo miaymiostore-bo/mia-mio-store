@@ -14,7 +14,14 @@ header{background:#0b1d17;color:var(--gold);border-bottom:1px solid #aa8a4b66}.n
 main{width:min(1120px,calc(100% - 40px));margin:0 auto;padding:58px 0 72px}.collection-head{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:24px;gap:24px}.collection-head h2{font:400 clamp(2.2rem,6vw,4rem)/1.02 Georgia,serif;letter-spacing:-.045em}.collection-head p{color:var(--wine);margin-bottom:9px;font-size:.88rem;font-weight:700;letter-spacing:.045em}.notice{margin-top:26px;padding:25px 27px;background:#f1eadb;border-left:3px solid #a58548}.notice h3{font:400 1.55rem Georgia,serif}.notice p{margin-top:8px;line-height:1.55}.filters{display:flex;flex-wrap:wrap;gap:16px;margin:24px 0}.filters label{display:grid;gap:5px;font-size:.88rem}.filters input,.filters select{border:1px solid var(--line);padding:10px;background:#fffdf8;color:var(--ink);max-width:100%;min-width:120px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,228px),1fr));gap:20px}.product{background:#fffdf8;border:1px solid var(--line);min-width:0}.product img,.image-fallback{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#eee8da}.image-fallback{display:grid;place-items:center;color:#534d41;padding:14px;text-align:center}.details{padding:16px}.details h3{font-size:1.05rem;margin-bottom:8px}.details p{font-size:.91rem;margin-bottom:6px}.details button{width:100%;border:1px solid var(--green);background:var(--green);color:#fff;padding:9px;margin-top:12px}.details button:disabled{border-color:#d9d0bc;background:#eee8da;color:#534d41}.selection{margin:0 0 22px;padding:16px;background:#eae2ce;border-left:3px solid #a58548}.selection button{background:none;border:1px solid #82683a;color:var(--ink);padding:5px 9px;margin-top:8px}.selection input{width:100%;padding:8px;margin-top:8px}.result-count{margin-bottom:14px}footer{background:var(--green);color:#f7edd4;padding:27px 20px;text-align:center;font-size:.9rem}
 @media(max-width:520px){.hero{padding:52px 20px 59px}.nav{height:64px}main{padding:41px 0 54px}.collection-head{align-items:start;flex-direction:column;gap:0}.filters label{width:100%}}
 .cart{margin-top:36px;padding:24px;background:#f1eadb;border:1px solid var(--line)}.cart h2{font:1.8rem Georgia,serif;margin-bottom:12px}.cart ul{padding:0;list-style:none}.cart li{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}.cart li span{flex:1 1 220px}.cart button{background:#fffdf8;color:var(--green);border:1px solid #82683a;padding:6px 10px}.contacts{display:grid;gap:14px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}.contacts div{display:grid;gap:7px}.contacts a{width:fit-content}.contacts .whatsapp{padding:8px 11px;background:var(--green);color:white;text-decoration:none}.nav button,.nav .cart-link{color:inherit;background:none;border:1px solid #aa8a4b66;padding:7px 10px;text-decoration:none;white-space:nowrap}
-.photo-button{display:block;width:100%;border:0;padding:0;background:#eee8da;cursor:zoom-in}.details .direct{background:transparent;color:var(--green);margin-top:8px}.product-dialog{width:min(690px,calc(100% - 28px));max-height:calc(100% - 28px);padding:18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);overflow:auto}.product-dialog::backdrop{background:#06130ed9}.dialog-top{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:10px}.dialog-top h2{font:1.5rem Georgia,serif}.dialog-top button{border:1px solid var(--line);padding:6px 10px;background:white;color:var(--ink)}.product-dialog img{display:block;width:100%;max-height:67vh;object-fit:contain;background:#eee8da;margin-top:12px}</style>
+.photo-button{display:block;width:100%;border:0;padding:0;background:#eee8da;cursor:zoom-in}.details .direct{background:transparent;color:var(--green);margin-top:8px}.product-dialog{width:min(690px,calc(100% - 28px));max-height:calc(100% - 28px);padding:18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);overflow:auto}.product-dialog::backdrop{background:#06130ed9}.dialog-top{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:10px}.dialog-top h2{font:1.5rem Georgia,serif}.dialog-top button{border:1px solid var(--line);padding:6px 10px;background:white;color:var(--ink)}.product-dialog img{display:block;width:100%;max-height:67vh;object-fit:contain;background:#eee8da;margin-top:12px}.size-guide{margin:10px 0 18px;padding:12px 16px;border:1px solid var(--line);background:#fffdf8}
+.size-guide summary{cursor:pointer;color:var(--green);font-weight:700}
+.size-guide summary:focus-visible{outline:2px solid #956826;outline-offset:3px}
+.size-guide p{margin-top:12px;font-size:.92rem;line-height:1.5;max-width:70ch}
+.size-guide table{width:100%;max-width:520px;margin-top:12px;border-collapse:collapse;font-size:.88rem;text-align:left}
+.size-guide th,.size-guide td{padding:7px 6px;border-bottom:1px solid var(--line)}
+.size-guide thead{background:#f1eadb}
+</style>
 <script src="./inventario.js" defer></script>
 </head>
 <body>
@@ -29,16 +36,34 @@ main{width:min(1120px,calc(100% - 40px));margin:0 auto;padding:58px 0 72px}.coll
 <a href="#coleccion">Explorar colección</a>
 </div></div>
 <main id="coleccion">
-<div class="collection-head"><div><p>Ropa interior masculina</p><h2>Calvin Klein</h2></div></div>
+<div class="collection-head"><div><p>Ropa interior</p><h2>Calvin Klein</h2></div></div>
 <section id="pending" class="notice"><h3>Colección en preparación</h3><p>Pronto podrás consultar los modelos, sus tallas y códigos.</p></section>
 <div id="inventory" hidden>
 <div class="filters">
+<label>Colección<select id="category"><option value="">Todas</option><option value="mujer">Mujer</option><option value="hombre">Hombre</option></select></label>
 <label>Buscar por código<input type="search" id="search" placeholder="Escribe el código"></label>
 <label>Talla<select id="size"><option value="">Todas las tallas</option></select></label>
 <label>Disponibilidad<select id="available"><option value="">Todos los productos</option><option value="yes">Disponibles</option></select></label>
 </div>
 <p class="result-count" id="count" role="status"></p>
-<div class="grid" id="grid"></div>
+<section id="mujer" aria-labelledby="mujer-title"><h3 id="mujer-title">Mujer</h3><div class="grid" id="women-grid"></div></section>
+<section id="hombre" aria-labelledby="hombre-title"><h3 id="hombre-title">Hombre</h3><details class="size-guide">
+  <summary>Guía de tallas de bóxers</summary>
+  <p>Rodea tu cintura con una cinta métrica flexible a la altura donde llevas el elástico del bóxer. Mantén la cinta horizontal y sin apretar. Busca tu medida en la tabla para elegir tu talla.</p>
+  <table aria-label="Medidas de cintura para bóxers de hombre">
+    <thead><tr><th scope="col">Talla</th><th scope="col">Cintura (cm)</th><th scope="col">Cintura (pulgadas)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">XS</th><td>60–66</td><td>24–26</td></tr>
+      <tr><th scope="row">S</th><td>71–76</td><td>28–30</td></tr>
+      <tr><th scope="row">M</th><td>81–86</td><td>32–34</td></tr>
+      <tr><th scope="row">L</th><td>91–97</td><td>36–38</td></tr>
+      <tr><th scope="row">XL</th><td>102–107</td><td>40–42</td></tr>
+      <tr><th scope="row">XXL</th><td>112–117</td><td>44–46</td></tr>
+    </tbody>
+  </table>
+  <p>Si tu medida queda entre dos rangos, consúltanos por WhatsApp y te ayudamos a elegir.</p>
+</details>
+<div class="grid" id="grid"></div></section>
 </div>
 <section id="carrito" class="cart" aria-labelledby="cart-title">
 <h2 id="cart-title">Carrito y contacto</h2>
@@ -66,15 +91,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const products = (Array.isArray(window.productos) ? window.productos : []).flatMap(record => {
     if (!record || typeof record.foto !== 'string' || !record.foto.trim() || /[/\\]/.test(record.foto)) return [];
     const filename = record.foto.trim().normalize('NFC');
-    const [, derivedSize, derivedCode] =
-      filename.match(/^talla\s+(\S+)(?:\s+trunk)?\s+c[oó]digo\s+([^\s.]+)\.[^.]+$/i) ||
-      filename.match(/^([^_]+)_([^_].*)\.[^.]+$/) || [];
+    const named =
+      filename.match(/^talla\s+(\S+)(?:\s+(trunk|mujer))?\s+c[oó]digo\s+([^\s.]+)\.[^.]+$/i) ||
+      [];
+    const legacy = named.length ? [] : filename.match(/^([^_]+)_([^_].*)\.[^.]+$/) || [];
+    const [, derivedSize = legacy[1], style, derivedCode = legacy[2]] = named;
     const size = String(record.talla ?? derivedSize ?? '').trim().toUpperCase();
     const code = String(record.codigo ?? derivedCode ?? '').trim();
     if (!size || !code) return [];
+    const women = style?.toLowerCase() === 'mujer';
     const isTrunk = /(?:^|[^a-z0-9])trunk(?:$|[^a-z0-9])/i.test(record.foto);
-    const cut = isTrunk ? 'Bóxer corto (Trunk)' : 'Bóxer clásico';
-    return [{ size, code, id: String(record.id ?? code), cut, photo: record.foto, available: record.disponible === true }];
+    const cut = women ? 'Ropa interior de mujer' : isTrunk ? 'Bóxer corto (Trunk)' : 'Bóxer clásico';
+    return [{ size, code, id: String(record.id ?? (women ? 'mujer-' + size + '-' + code : code)), women, cut, photo: record.foto, available: record.disponible === true }];
   });
   const cartKey = 'mia-y-mio-carrito';
   const cart = new Map();
@@ -141,6 +169,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const search = byId('search');
   const availability = byId('available');
   const grid = byId('grid');
+  const womenGrid = byId('women-grid');
+  const category = byId('category');
 
   byId('pending').hidden = true;
   byId('inventory').hidden = false;
@@ -222,6 +252,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function render() {
     const query = search.value.trim().toLocaleLowerCase('es');
     const matched = products.filter(product =>
+      (!category.value || (category.value === 'mujer') === product.women) &&
       product.code.toLocaleLowerCase('es').includes(query) &&
       (!sizeFilter.value || product.size === sizeFilter.value) &&
       (!availability.value || product.available)
@@ -229,9 +260,15 @@ document.addEventListener('DOMContentLoaded', () => {
     byId('count').textContent = matched.length === 0
       ? 'No hay productos que coincidan con la búsqueda.'
       : matched.length === 1 ? '1 producto' : matched.length + ' productos';
-    grid.replaceChildren(...matched.map(card));
+    const women = matched.filter(product => product.women);
+    const men = matched.filter(product => !product.women);
+    byId('mujer').hidden = !women.length;
+    byId('hombre').hidden = !men.length && category.value !== 'hombre';
+    womenGrid.replaceChildren(...women.map(card));
+    grid.replaceChildren(...men.map(card));
   }
 
+  category.addEventListener('change', render);
   search.addEventListener('input', render);
   sizeFilter.addEventListener('change', render);
   availability.addEventListener('change', render);
@@ -240,6 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 </body>
 </html>
+
 
 
 

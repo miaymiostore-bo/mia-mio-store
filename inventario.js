@@ -394,7 +394,8 @@ window.productos = [
     "disponible": true
   },
   {
-    "foto": "Talla XL Código 290.jpg", "id": "290-XL",
+    "foto": "Talla XL Código 290.jpg",
+    "id": "290-XL",
     "disponible": true
   },
   {
@@ -409,6 +410,141 @@ window.productos = [
   {
     "foto": "Talla XL Código 293.jpg",
     "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 1.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 2.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 3.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 4.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 5.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 6.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 7.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 8.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Mujer Código 9.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla M Mujer Código 15.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla M Mujer Código 17.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla M Mujer Código 18.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla M Mujer Código 19.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla M Mujer Código 21.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 40.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 41.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 42.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 43.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 44.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 45.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 46.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 48.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Mujer Código 49.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 60.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 61.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 62.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 63.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 64.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 65.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 66.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 67.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 68.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XL Mujer Código 69.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla XS Mujer Código 88.jpg",
+    "disponible": true
   }
 ];
-
