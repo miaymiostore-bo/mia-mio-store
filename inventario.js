@@ -11,7 +11,7 @@ window.productos = [
   },
   {
     "foto": "Talla S Código 201.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Código 202.jpg",
@@ -23,15 +23,15 @@ window.productos = [
   },
   {
     "foto": "Talla S Código 204.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Código 205.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Trunk Código 150.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Trunk Código 151.jpg",
@@ -179,7 +179,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Trunk Código 237.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Trunk Código 238.jpg",
@@ -227,11 +227,11 @@ window.productos = [
   },
   {
     "foto": "Talla L Código 249.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Código 250.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Código 251.jpg",
@@ -279,7 +279,7 @@ window.productos = [
   },
   {
     "foto": "Talla L Código 262.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Código 263.jpg",
@@ -409,7 +409,7 @@ window.productos = [
   },
   {
     "foto": "Talla XL Código 293.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Mujer Código 1.jpg",
@@ -453,7 +453,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Mujer Código 17.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Mujer Código 18.jpg",
@@ -461,7 +461,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Mujer Código 19.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Mujer Código 21.jpg",
@@ -469,7 +469,7 @@ window.productos = [
   },
   {
     "foto": "Talla S Mujer Código 40.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Mujer Código 41.jpg",
@@ -485,11 +485,11 @@ window.productos = [
   },
   {
     "foto": "Talla S Mujer Código 44.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Mujer Código 45.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Mujer Código 46.jpg",
