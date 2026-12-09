@@ -45,7 +45,7 @@ main{width:min(1120px,calc(100% - 40px));margin:0 auto;padding:58px 0 72px}.coll
 <label>Colección<select id="category"><option value="">Todas</option><option value="mujer">Mujer</option><option value="hombre">Hombre</option></select></label>
 <label>Buscar por código<input type="search" id="search" placeholder="Escribe el código"></label>
 <label>Talla<select id="size"><option value="">Todas las tallas</option></select></label>
-<label>Disponibilidad<select id="available"><option value="">Todos los productos</option><option value="yes">Disponibles</option></select></label>
+
 </div>
 <p class="result-count" id="count" role="status"></p>
 <section id="mujer" aria-labelledby="mujer-title"><h3 id="mujer-title">Mujer</h3><div class="grid" id="women-grid"></div></section>
@@ -169,14 +169,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const sizeFilter = byId('size');
   const search = byId('search');
-  const availability = byId('available');
+  const availableProducts = products.filter(product => product.available);
   const grid = byId('grid');
   const womenGrid = byId('women-grid');
   const category = byId('category');
 
   byId('pending').hidden = true;
   byId('inventory').hidden = false;
-  const sizes = [...new Set(products.map(product => product.size))];
+  const sizes = [...new Set(availableProducts.map(product => product.size))];
   sizes.sort((a, b) => a.localeCompare(b, 'es', { numeric: true }));
   sizes.forEach(size => sizeFilter.add(new Option(size, size)));
 
@@ -259,11 +259,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function render() {
     const query = search.value.trim().toLocaleLowerCase('es');
-    const matched = products.filter(product =>
+    const matched = availableProducts.filter(product =>
       (!category.value || (category.value === 'mujer') === product.women) &&
       product.code.toLocaleLowerCase('es').includes(query) &&
-      (!sizeFilter.value || product.size === sizeFilter.value) &&
-      (!availability.value || product.available)
+      (!sizeFilter.value || product.size === sizeFilter.value)
     );
     byId('count').textContent = matched.length === 0
       ? 'No hay productos que coincidan con la búsqueda.'
@@ -279,7 +278,7 @@ document.addEventListener('DOMContentLoaded', () => {
   category.addEventListener('change', render);
   search.addEventListener('input', render);
   sizeFilter.addEventListener('change', render);
-  availability.addEventListener('change', render);
+
   render();
 });
 </script>
