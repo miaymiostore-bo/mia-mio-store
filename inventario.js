@@ -119,7 +119,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Código 222.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Código 223.jpg",
@@ -131,7 +131,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Código 225.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Código 226.jpg",
@@ -375,7 +375,7 @@ window.productos = [
   },
   {
     "foto": "Talla XL Código 285.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla XL Código 286.jpg",
@@ -457,7 +457,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Mujer Código 18.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Mujer Código 19.jpg",
@@ -573,6 +573,10 @@ window.productos = [
   },
   {
     "foto": "Talla S Código 85.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla L Código 300.jpeg",
     "disponible": true
   }
 ];
