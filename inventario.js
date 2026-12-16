@@ -75,7 +75,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Código 210.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Código 211.jpg",
@@ -143,7 +143,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Código 228.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Trunk Código 229.jpg",
@@ -259,7 +259,7 @@ window.productos = [
   },
   {
     "foto": "Talla L Código 257.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Trunk Código 258.jpg",
@@ -509,7 +509,7 @@ window.productos = [
   },
   {
     "foto": "Talla XL Mujer Código 61.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla XL Mujer Código 62.jpg",
@@ -537,7 +537,7 @@ window.productos = [
   },
   {
     "foto": "Talla XL Mujer Código 68.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla XL Mujer Código 69.jpg",
