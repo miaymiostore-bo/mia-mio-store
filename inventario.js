@@ -15,7 +15,7 @@ window.productos = [
   },
   {
     "foto": "Talla S Código 202.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla S Código 203.jpg",
@@ -441,7 +441,7 @@ window.productos = [
   },
   {
     "foto": "Talla L Mujer Código 8.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Mujer Código 9.jpg",
@@ -553,7 +553,7 @@ window.productos = [
   },
   {
     "foto": "Talla L Código 9.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Código 10.jpg",
