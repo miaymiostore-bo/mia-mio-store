@@ -578,5 +578,33 @@ window.productos = [
   {
     "foto": "Talla L Código 300.jpeg",
     "disponible": false
+  },
+  {
+    "foto": "Talla S Trunk Código 310.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Trunk Código 311.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Trunk Código 312.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Trunk Código 313.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Trunk Código 314.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Trunk Código 315.jpg",
+    "disponible": true
+  },
+  {
+    "foto": "Talla S Trunk Código 316.jpg",
+    "disponible": true
   }
 ];
