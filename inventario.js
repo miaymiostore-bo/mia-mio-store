@@ -674,5 +674,16 @@ window.productos = [
   {
     "foto": "Talla M Trunk Código 333.jpg",
     "disponible": true
-  }
+  },
+  {"foto":"Talla L Trunk Código 334.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 335.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 336.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 337.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 338.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 339.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 340.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 341.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 342.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 343.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 344.jpg","disponible":true}
 ];
