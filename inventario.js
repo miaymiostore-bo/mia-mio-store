@@ -127,7 +127,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Código 224.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Código 225.jpg",
@@ -187,7 +187,7 @@ window.productos = [
   },
   {
     "foto": "Talla M Trunk Código 239.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Trunk Código 240.jpg",
@@ -437,7 +437,7 @@ window.productos = [
   },
   {
     "foto": "Talla L Mujer Código 7.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Mujer Código 8.jpg",
@@ -561,7 +561,7 @@ window.productos = [
   },
   {
     "foto": "Talla L Código 13.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla L Código 15.jpg",
@@ -609,11 +609,11 @@ window.productos = [
   },
   {
     "foto": "Talla M Trunk Código 317.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Trunk Código 318.jpg",
-    "disponible": true
+    "disponible": false
   },
   {
     "foto": "Talla M Trunk Código 319.jpg",
@@ -677,14 +677,14 @@ window.productos = [
   },
   {"foto":"Talla L Trunk Código 334.jpg","disponible":true},
   {"foto":"Talla L Trunk Código 335.jpg","disponible":true},
-  {"foto":"Talla L Trunk Código 336.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 336.jpg","disponible":false},
   {"foto":"Talla L Trunk Código 337.jpg","disponible":true},
   {"foto":"Talla L Trunk Código 338.jpg","disponible":true},
   {"foto":"Talla L Trunk Código 339.jpg","disponible":true},
   {"foto":"Talla L Trunk Código 340.jpg","disponible":true},
   {"foto":"Talla L Trunk Código 341.jpg","disponible":true},
   {"foto":"Talla L Trunk Código 342.jpg","disponible":true},
-  {"foto":"Talla L Trunk Código 343.jpg","disponible":true},
+  {"foto":"Talla L Trunk Código 343.jpg","disponible":false},
   {"foto":"Talla L Trunk Código 344.jpg","disponible":true},
   {"foto":"Talla XL Trunk Código 345.jpg","disponible":true},
   {"foto":"Talla XL Trunk Código 346.jpg","disponible":true},
@@ -696,5 +696,5 @@ window.productos = [
   {"foto":"Talla XL Trunk Código 352.jpg","disponible":true},
   {"foto":"Talla XL Trunk Código 353.jpg","disponible":true},
   {"foto":"Talla XL Trunk Código 354.jpg","disponible":true},
-  {"foto":"Talla XL Trunk Código 355.jpg","disponible":true}
+  {"foto":"Talla XL Trunk Código 355.jpg","disponible":false}
 ];
